@@ -1,0 +1,118 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Azure Family Icon Theme",
+  "author": "Zed Extensions",
+  "themes": [
+    {
+      "name": "Azure Family",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/folder.svg",
+        "expanded": "./icons/folder-open.svg"
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/chevron-right.svg",
+        "expanded": "./icons/chevron-down.svg"
+      },
+      "file_suffixes": {
+        "rs": "rust",
+        "go": "go",
+        "py": "python",
+        "js": "js",
+        "mjs": "js",
+        "cjs": "js",
+        "ts": "ts",
+        "tsx": "ts",
+        "json": "json",
+        "html": "html",
+        "htm": "html",
+        "css": "css",
+        "scss": "css",
+        "md": "md",
+        "markdown": "md",
+        "env": "lock",
+        "toml": "config",
+        "yaml": "config",
+        "yml": "config",
+        "json5": "config",
+        "lock": "lock",
+        "png": "image",
+        "jpg": "image",
+        "svg": "image",
+        "gif": "image",
+        "sh": "script",
+        "bash": "script",
+        "bat": "script",
+        "ps1": "script",
+        "db": "db",
+        "sqlite": "db",
+        "c": "code",
+        "cpp": "code",
+        "test": "test",
+        "spec": "test",
+        "jsx": "js",
+        "vue": "code",
+        "svelte": "code",
+        "rb": "code",
+        "php": "code",
+        "java": "code"
+      },
+      "file_icons": {
+        "rust": {
+          "path": "./icons/rust.svg"
+        },
+        "go": {
+          "path": "./icons/go.svg"
+        },
+        "python": {
+          "path": "./icons/python.svg"
+        },
+        "js": {
+          "path": "./icons/js.svg"
+        },
+        "ts": {
+          "path": "./icons/ts.svg"
+        },
+        "json": {
+          "path": "./icons/json.svg"
+        },
+        "html": {
+          "path": "./icons/html.svg"
+        },
+        "css": {
+          "path": "./icons/css.svg"
+        },
+        "md": {
+          "path": "./icons/md.svg"
+        },
+        "lock": {
+          "path": "./icons/lock.svg"
+        },
+        "image": {
+          "path": "./icons/image.svg"
+        },
+        "config": {
+          "path": "./icons/config.svg"
+        },
+        "code": {
+          "path": "./icons/code.svg"
+        },
+        "test": {
+          "path": "./icons/test.svg"
+        },
+        "db": {
+          "path": "./icons/db.svg"
+        },
+        "markdown": {
+          "path": "./icons/markdown.svg"
+        },
+        "script": {
+          "path": "./icons/script.svg"
+        },
+        "default": {
+          "path": "./icons/file.svg"
+        }
+      }
+    }
+  ]
+}
